@@ -1,5 +1,14 @@
 [
  {
+  "id": "P-00",
+  "file": "images/P-00.webp",
+  "section": "開場",
+  "kind": "真實照片（教練提供；AI 清除背景中的他人與手，臉與名牌保留原圖像素）",
+  "caption": "黃士恒（照片：教練提供）",
+  "date": "2026.11.19 提供",
+  "source": "教練提供"
+ },
+ {
   "id": "IMG-002",
   "file": "images/IMG-002.webp",
   "section": "經歷與里程碑",
@@ -24,23 +33,11 @@
   "kind": "生成插畫（頁面標註示意）"
  },
  {
-  "id": "IMG-006",
-  "file": "images/IMG-006.webp",
-  "section": "聯絡",
-  "type": "概念",
-  "ratio": "16:9",
-  "ref": "無",
-  "prompt": "Warm gouache-and-risograph illustration, wide 16:9. Golden-hour Tainan old street with arcade pillars and a red-brick shophouse doorway; a friendly mixed-breed Taiwan dog and an orange cat sit together on the doorstep beside a cream ceramic bowl, looking toward the viewer as if welcoming visitors; a scooter parked in soft focus, potted plants, warm lantern light. Palette: rooibos red-brown, goat-milk cream, deep teal green, mustard accent. Keep the left third calm and uncluttered. No text, letters, numbers, shop signs, logos or labels anywhere.",
-  "caption": "台南騎樓門口：台灣犬與橘貓迎客",
-  "alt": "黃昏的台南騎樓老街，一隻台灣犬和一隻橘貓並坐在紅磚門口，旁邊放著一碗飲品（插畫）",
-  "kind": "生成插畫（頁面標註示意）"
- },
- {
   "id": "P-01",
   "file": "images/P-01.webp",
-  "section": "開場",
+  "section": "生活事蹟",
   "kind": "真實照片（本人社群公開貼文）",
-  "caption": "本人 Facebook 騎車自拍，斗六車站",
+  "caption": "生活照：和車友騎車到斗六車站，對鏡頭比讚（車牌已模糊）",
   "date": "2026.04.16",
   "source": "https://www.facebook.com/heng0933501305/"
  },
@@ -90,21 +87,12 @@
   "source": "https://www.facebook.com/p/BNI-台南市區-金貴鈦金分會-100025054496051/"
  },
  {
-  "id": "P-07",
-  "file": "images/P-07.webp",
-  "section": "公益分享",
-  "kind": "真實照片（本人社群公開貼文）",
-  "caption": "本人 IG：為浪浪新朋友分擔的貼文",
-  "date": "",
-  "source": "https://www.instagram.com/heng0933501305/"
- },
- {
   "id": "P-08",
   "file": "images/P-08.webp",
   "section": "公益分享",
   "kind": "真實照片（本人社群公開貼文）",
-  "caption": "本人 IG：法鬥迎不迎 公益陪伴日 × 文化平權 海報",
-  "date": "2026.08.24",
+  "caption": "本人 IG 分享的活動海報：「法鬥逗不逗 公益陪伴日 × 文化平權」（活動 2026.08.26，台南五甲教養院）",
+  "date": "2026.08.17",
   "source": "https://www.instagram.com/heng0933501305/"
  },
  {
